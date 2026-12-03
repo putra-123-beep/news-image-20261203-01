@@ -45,16 +45,16 @@ HERO = [
      "Missile hits Kyiv mall as 25 die across Ukraine",
      "Obolon mall strike kills at least 4; Kharkiv bus station kills 6. "
      "Germany's embassy damaged.",
-     "BBC / REUTERS"),
+     "BBC \u00b7 CONFIRMED"),
     ("SPACE",
      "Europa Clipper skims past Earth",
      "Jupiter-bound craft passes at 3:14 p.m. EST, 3,200 km up west of "
      "Africa, for a gravity push.",
-     "NASA"),
+     "NASA \u00b7 CONFIRMED"),
     ("BEIJING, CHINA",
      "Kim heads home as China visit ends",
      "Kim ends his first state visit to China; he and Xi pledge closer ties.",
-     "REUTERS"),
+     "REUTERS \u00b7 REPORTED"),
 ]
 
 BIG_NUMBERS = [
@@ -67,17 +67,17 @@ BIG_NUMBERS = [
 
 # Mini scenes 4-9: (number, region, headline, sub-line, source)
 MINI = [
-    (4, "RIYADH", "Debris hits Riyadh tower",
+    (4, "RIYADH \u00b7 REPORTED", "Debris hits Riyadh tower",
      "4 people hurt", "AL JAZEERA"),
-    (5, "GAZA", "Gaza storms flood tents",
+    (5, "GAZA \u00b7 REPORTED", "Gaza storms flood tents",
      "20,000+ tents hit", "GAZA"),
-    (6, "HORMUZ", "Tanker hits mine",
+    (6, "HORMUZ \u00b7 REPORTED", "Tanker hits mine",
      "Tanker explodes and burns", "REUTERS"),
-    (7, "DELHI", "India votes to grow parliament",
-     "Bills pass 177\u201365", "RAJYA SABHA"),
-    (8, "NEPAL", "Nepal declares 3,915 dead",
+    (7, "DELHI \u00b7 OFFICIAL", "India votes to grow parliament",
+     "Passes 177\u201365; cap is 850", "RAJYA SABHA"),
+    (8, "NEPAL \u00b7 OFFICIAL", "Nepal declares 3,915 dead",
      "Missing since August floods", "AP"),
-    (9, "MAURITANIA", "Boat sinks off Mauritania",
+    (9, "MAURITANIA \u00b7 REPORTED", "Boat sinks off Mauritania",
      "100+ feared dead", "ONETURN"),
 ]
 
@@ -420,7 +420,7 @@ def draw_mini(draw, img):
         MINI_SCENES[i](ldraw, 0, 0, pw - 2, 96)
         img.paste(layer, (x + 1, y0 + 1))
         draw.text((x + 6, y0 + 100), f"{n}. {region}",
-                  font=SANS_B(10), fill=RED)
+                  font=SANS_B(9), fill=RED)
         for j, ln in enumerate(wrap(draw, head, SANS_B(11), pw - 12)[:2]):
             draw.text((x + 6, y0 + 113 + j * 13), ln, font=SANS_B(11),
                       fill=INK)
@@ -551,6 +551,11 @@ def draw_footer(draw):
     draw.text((24, y0 + 32),
               "Drawn in code: 10 scenes + schematic map + 30 stories across 11 "
               "regions. THE WORLD IN ONE DAY \u2014 3 December 2026.",
+              font=SANS(10), fill=MUTED)
+    draw.text((24, y0 + 48),
+              "Status flags: CONFIRMED = reported by several outlets \u00b7 "
+              "REPORTED = reported by one outlet \u00b7 OFFICIAL = announced "
+              "by the authority.",
               font=SANS(10), fill=MUTED)
 
 
