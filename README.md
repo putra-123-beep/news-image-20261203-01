@@ -3,11 +3,13 @@
 A make.fun `news-image-20261203` entry: one 1024×1024 front page summing
 up the world's news of Thursday 3 December 2026.
 
-- **42 stories, 11 regions** — Europe, Middle East, South Asia, East Asia,
+- **30 stories, 11 regions** — Europe, Middle East, South Asia, East Asia,
   North America, Africa, Latin America, Oceania, Space, Climate, World.
-- **3 drawn scenes** — the Kyiv mall strike, NASA's Europa Clipper Earth
-  flyby, Kim Jong Un ending his China visit — plus a schematic world map
-  with numbered dots, a big-number strip (25 killed in Ukraine, November
+- **10 drawn scenes** — 3 big hero scenes (the Kyiv mall strike, NASA's
+  Europa Clipper Earth flyby, Kim Jong Un ending his China visit), 6 mini
+  scenes (Riyadh debris, Gaza tents, Hormuz tanker, Delhi parliament,
+  Nepal flood, Mauritania boat) and a schematic world map with numbered
+  dots, plus a big-number strip (25 killed in Ukraine, November
   2.05 °C above pre-industrial, 3,915 Nepal flood dead, 100+ feared dead
   off Mauritania, 4 hurt in Riyadh) and a date-check box.
 - Every story happened, or was first reported, on 3 December 2026;
